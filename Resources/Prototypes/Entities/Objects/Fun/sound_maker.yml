@@ -52,9 +52,15 @@
   - type: PhysicalComposition #imp edit start
     materialComposition:
       Steel: 50 #imp edit end
+  # imp edit start
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  # imp edit end
 
 - type: entity
-  parent: BaseItem
+  parent: BikeHorn # imp edit, but I have no idea why it wasn't already like this
   id: CluwneHorn
   name: broken bike horn
   description: A broken horn off of a bicycle.
@@ -331,6 +337,12 @@
   - type: Tag
     tags:
     - ToyRubberDuck
+  # imp edit start
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  # imp edit end
 
 - type: entity
   parent: BaseRubberToy
@@ -357,6 +369,12 @@
   - type: MeleeWeapon
     wideAnimationRotation: 110
     soundHit: *SoundRubberChicken
+  # imp edit start
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  # imp edit end
 
 - type: entity
   parent: BaseItem
@@ -420,6 +438,12 @@
     materialComposition:
       Steel: 100
       Plastic: 100 #imp edit end
+  # imp edit start
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  # imp edit end
 
 - type: entity
   parent: BaseItem
@@ -486,6 +510,12 @@
   - type: PhysicalComposition #imp edit start
     materialComposition:
       Cloth: 100 #imp edit end
+  # imp edit start
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  # imp edit end
 
 - type: entity
   parent: BaseItem
@@ -520,3 +550,9 @@
     hidden: true
   - type: UseDelay
     delay: 2.0
+  # imp edit start
+  - type: TriggerOnSignal
+  - type: DeviceLinkSink
+    ports:
+    - Trigger
+  # imp edit end
